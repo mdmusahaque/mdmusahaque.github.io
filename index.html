@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md Musa Haque | AI, Machine Learning, Healthcare &amp; Robotics Researcher</title>
+<meta name="description" content="Portfolio of Md Musa Haque, PhD student in Computer Science &amp; Engineering at Wright State University. Research in artificial intelligence, machine learning, neural networks, AI in healthcare, robotics, data science and knowledge engineering.">
+<meta name="author" content="Md Musa Haque">
+<meta name="theme-color" content="#070713">
+<meta property="og:title" content="Md Musa Haque | AI, ML, Healthcare &amp; Robotics Researcher">
+<meta property="og:description" content="Publications, projects, research ideas and CV of Md Musa Haque.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/profile.jpg">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="progress"></div>
+<canvas id="net"></canvas>
+<div class="aurora"><i></i><i></i><i></i></div>
+<div class="cursor-glow" id="glow"></div>
+
+<!-- Profile links: very top -->
+<div class="topstrip" id="topstrip"><span class="lbl">Find my work</span></div>
+
+<nav class="nav">
+  <a class="brand" href="#top"><span class="m">M</span><span>Md Musa Haque</span></a>
+  <ul class="menu" id="menu">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#research">Research Ideas</a></li>
+    <li><a href="#service">Service</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button class="icon-btn" id="theme" aria-label="Toggle light and dark theme" title="Toggle theme">☾</button>
+    <button class="icon-btn" id="burger" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-left">
+      <div class="profile reveal">
+        <div class="photo" id="photo" title="Click me!">
+          <div class="ring"></div><div class="ring two"></div>
+          <div class="frame"><img src="assets/profile.jpg" alt="Portrait of Md Musa Haque" width="720" height="900"><div class="scan"></div></div>
+        </div>
+        <div class="who">
+          <div class="pname">Md Musa Haque</div>
+          <div class="pdesig">PhD Student, Computer Science &amp; Engineering<br>Wright State University, Dayton, Ohio</div>
+        </div>
+      </div>
+      <div class="hello reveal" style="--d:.05s"><span class="dot"></span> Open to research collaboration</div>
+      <h1 class="reveal" style="--d:.08s">Building <span class="grad-text">Trustworthy AI</span> for a Transformative Future...</h1>
+      <div class="typed reveal" id="typed" style="--d:.16s"></div>
+      <p class="bio reveal" style="--d:.24s">PhD student in Computer Science &amp; Engineering at Wright State University. I build explainable, trustworthy AI for healthcare and intelligent robotic systems, turning data into decisions that help people.</p>
+      <div class="chips reveal" id="chips" style="--d:.32s"></div>
+      <div class="cta reveal" style="--d:.4s">
+        <a class="btn primary" id="cvbtn" href="assets/Md_Musa_Haque_CV.pdf" download>⬇ Download CV</a>
+        <a class="btn ghost" href="#publications">View Publications</a>
+        <a class="btn ghost" href="#research">Research Ideas</a>
+      </div>
+    </div>
+    <div class="globe-wrap reveal" style="--d:.2s">
+      <canvas id="globe" aria-label="Rotating 3D wireframe globe labelled AI, ML, Robotics, Healthcare, Data Science, Knowledge Engineering and IoT" role="img"></canvas>
+      <div class="globe-hint">drag to spin · click a label</div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="statsbar" aria-label="Academic highlights">
+    <div class="stats-border reveal">
+      <div class="stats">
+        <div class="stat"><div class="num" data-key="citations">—</div><div class="lab">Total Citations</div><div class="live off" id="citeLive">checking</div></div>
+        <div class="stat"><div class="num" data-key="pubs">0</div><div class="lab">Publications</div><div class="live">auto-counted</div></div>
+        <div class="stat"><div class="num" data-key="reviews">0</div><div class="lab">Peer-Review Certificates</div><div class="live">auto-counted</div></div>
+        <div class="stat"><div class="num" data-key="editorial">0</div><div class="lab">Editorial Board Memberships</div><div class="live">auto-counted</div></div>
+      </div>
+    </div>
+    <div class="marquee"><div class="track" id="marquee"></div></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="eyebrow reveal">About</div>
+    <h2 class="title reveal">Exploring the frontiers of AI. <span class="grad-text">Shaping the technologies of tomorrow.</span></h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>Driven by curiosity and a vision for innovation, I explore the frontiers of <b>Artificial Intelligence, Machine Learning, Neural Networks, Robotics</b>, and intelligent systems. My research interests span <b>AI in Healthcare, Data Science, Knowledge Engineering</b>, and the <b>Internet of Things (IoT)</b>, with a passion for advancing intelligent technologies that bridge scientific discovery and real-world impact.</p>
+        <p>I aspire to contribute to a future where intelligence, innovation, and interdisciplinary research redefine the boundaries of what is possible.</p>
+      </div>
+      <div class="edu glass reveal" style="--d:.15s">
+        <h3>🎓 Education</h3>
+        <div id="edu"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="eyebrow reveal">Skills</div>
+    <h2 class="title reveal">Technical <span class="grad-text">toolbox</span></h2>
+    <p class="lead reveal">Organized by area, from machine learning and big data to robotics, control and mechanical design.</p>
+    <div class="skills-grid" id="skillsGrid"></div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="eyebrow reveal">Projects</div>
+    <h2 class="title reveal">Things I have <span class="grad-text">built &amp; studied</span></h2>
+    <p class="lead reveal">From a wearable exoskeleton to explainable clinical AI.</p>
+    <div class="proj-grid" id="projGrid"></div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="eyebrow reveal">Experience</div>
+    <h2 class="title reveal">Work <span class="grad-text">experience</span></h2>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications">
+    <div class="eyebrow reveal">Publications</div>
+    <h2 class="title reveal">Research <span class="grad-text">publications</span></h2>
+    <p class="lead reveal">Click any title to open the paper on its website. Also see my <a href="https://scholar.google.com/citations?user=ogv4OrIAAAAJ&hl=en" target="_blank" rel="noopener" style="color:var(--c2);font-weight:700">Google Scholar profile</a>.</p>
+    <div class="pub-tools reveal">
+      <label class="search"><input id="q" type="search" placeholder="Search title or journal..." aria-label="Search publications"></label>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div class="pub-list" id="pubList"></div>
+  </section>
+
+  <!-- RESEARCH IDEAS -->
+  <section id="research">
+    <div class="eyebrow reveal">Research Vision</div>
+    <h2 class="title reveal">Research ideas for the <span class="grad-text">next chapter</span></h2>
+    <p class="lead reveal">Directions that grow directly from my publications and projects, with a planned timeline. Open to collaborators and advisors who find them interesting.</p>
+    <div class="ideas" id="ideas"></div>
+    <div class="charts">
+      <div class="chart glass wide" id="chRoad"><h3>Research roadmap</h3><div class="sub">Planned windows for each idea, 2027 – 2028</div><div id="gantt"></div></div>
+      <div class="chart glass" id="chYear"><h3>Publication output by year</h3><div class="sub">Built automatically from the publication list</div><div id="yearSvg"></div></div>
+      <div class="chart glass" id="chRadar"><h3>Research focus profile</h3><div class="sub">Share of publications by topic</div><div id="radarSvg"></div></div>
+      <div class="chart glass wide" id="chBub"><h3>Impact vs. feasibility</h3><div class="sub">Indicative self-assessment of each proposed idea (bubble size = planned duration)</div><div id="bubSvg"></div></div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service">
+    <div class="eyebrow reveal">Academic Service</div>
+    <h2 class="title reveal">Editorial, reviewing &amp; <span class="grad-text">awards</span></h2>
+    <div class="service-grid">
+      <div class="svc glass reveal"><h3>📚 Editorial Board Membership</h3><ul id="editorial"></ul></div>
+      <div class="svc glass reveal" style="--d:.1s"><h3>✅ Peer Reviewer Certification</h3><ul id="reviews"></ul></div>
+      <div class="award glass reveal" id="awards"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="box glass reveal">
+      <h2>Let's build something <span class="grad-text">intelligent</span></h2>
+      <p>Interested in collaboration, a research discussion or a PhD-level opportunity? I would love to hear from you.</p>
+      <div class="cta">
+        <a class="btn primary" id="mailbtn" href="mailto:haque.36@wright.edu">✉ haque.36@wright.edu</a>
+        <a class="btn ghost" href="assets/Md_Musa_Haque_CV.pdf" download>⬇ Download CV</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> Md Musa Haque · Built with care · Last updated <span id="upd"></span></footer>
+
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
