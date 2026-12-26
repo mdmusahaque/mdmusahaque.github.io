@@ -1,0 +1,15 @@
+/* Calm, journal-like finish on top of the shared styles */
+h1 em,.name em{font-style:normal;background:none;color:var(--accent);animation:none}
+h1{letter-spacing:-.01em}
+.glass{border-radius:12px;box-shadow:0 6px 24px rgba(10,25,55,.07)}
+.cv{background:var(--accent);border:2px solid var(--accent);color:var(--cvink);animation:none}
+.cv::before{animation:sweep 5s infinite;opacity:.45}
+.cv:hover{box-shadow:0 8px 24px rgba(var(--accent-rgb),.35);transform:translateY(-2px)}
+.avatar{background:var(--accent);box-shadow:0 8px 24px rgba(10,25,55,.18)}
+#spot{opacity:.45}
+#fx{opacity:.55}
+#bubbles li{animation:none;box-shadow:none}
+#bubbles li:hover,#bubbles li.on{background:var(--accent);color:var(--cvink);box-shadow:none}
+.socials a:hover,.socials a:focus-visible{box-shadow:0 8px 20px rgba(10,25,55,.18)}
+.socials.named a:hover,.socials.named a:focus-visible{transform:translateY(-2px)}
+[data-theme=light] .label.on{background:var(--accent);color:#fff;box-shadow:none}

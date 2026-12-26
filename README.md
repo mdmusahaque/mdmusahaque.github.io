@@ -1,21 +1,36 @@
-# Md Musa Haque · Research Portfolio
+# Md Musa Haque · Research Portfolio (v4.0.5: Oxford Scholar theme)
 
-Static site (no build step). Works on GitHub Pages.
+Static site, no build step.
 
-## Publish on GitHub Pages
-1. Create a repo named `<your-username>.github.io` (or any name).
-2. Upload **all files in this folder** to the repo root (keep `index.html` at the top level).
-3. Repo → Settings → Pages → Source: *Deploy from a branch* → `main` / `(root)`.
-4. Open `https://<your-username>.github.io`.
+## Upload
+1. Unzip. Upload **everything inside** to the root of `mdmusahaque.github.io`, including the hidden `.github` folder.
+2. In the repo, delete `.github/workflows/jekyll-gh-pages.yml` (a second deploy workflow that competes with this one).
+3. Settings → Pages → Source: **GitHub Actions**.
+4. Actions tab → "Update metrics and deploy" → Run workflow.
 
-## Update the site
-Everything is driven by **`js/data.js`**: publications, skills, projects, experience, peer reviews,
-editorial boards, research ideas. The four counters, charts and filters update automatically.
+## File map
+| To change | Edit |
+|---|---|
+| Name, links, research fields, Scholar citation number | `data/profile.js` |
+| Publications | `data/publications.js` |
+| Education, work, projects | `data/experience.js` |
+| First individual project | `data/thesis.js` |
+| Live citations | `js/citations.js` |
+| Skills | `data/skills.js` |
+| Editorial boards, reviews, awards | `data/service.js` |
+| Research roadmap | `data/roadmap.js` |
+| Colors and fonts | `css/theme.css` |
+| Day mode colors and button | `css/day.css`, `js/theme.js` |
+| Layout / effects | `css/layout.css`, `css/effects.css` |
+| Mouse effect | `js/cursor.js` |
+| 3D design ("Neural Cortex") | `js/wireframe.js` |
+| Photo / CV | `assets/` (keep the same file names) |
 
-- Add a paper → add one entry to `publications` (set `url` to the journal/DOI page).
-- Counters: publications, reviews and editorial boards are counted from the data. Citations come live from
-  OpenAlex (via your ORCID) and are cached 12 h; `.github/workflows/update-stats.yml` also saves a daily
-  backup to `data/stats.json`. To show your exact Google Scholar number, set `citationsManual` in `data.js`.
-- New CV → replace `assets/Md_Musa_Haque_CV.pdf` (keep the file name).
-- New photo → replace `assets/profile.jpg` (4:5 portrait works best).
-- Tab icon: `assets/favicon.svg` (the "M").
+## What updates automatically (daily)
+- **Publications:** curated list, plus new papers OpenAlex links to your ORCID.
+- **Citations:** OpenAlex total (usually lower than Google Scholar). Set `citationsManual` in `data/profile.js` to show your Scholar number instead.
+- **Peer reviews:** the higher of your list and your public ORCID peer-review record.
+- **Editorial boards:** manual, in `data/service.js` (no public source).
+
+If the run log shows an OpenAlex warning, get a free key at openalex.org and add it as the repo secret `OPENALEX_API_KEY`.
+GitHub pauses scheduled runs after 60 days without repo activity; re-enable in the Actions tab.

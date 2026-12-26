@@ -1,0 +1,22 @@
+/* v4.0.5 THEME: "Oxford Scholar". Day: ivory and Oxford blue. Night: navy and gold. */
+@font-face{font-family:'Source Serif';font-weight:600;font-display:swap;src:url(../assets/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Serif';font-weight:700;font-display:swap;src:url(../assets/fonts/source-serif-4-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url(../assets/fonts/inter-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;font-display:swap;src:url(../assets/fonts/inter-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url(../assets/fonts/inter-latin-600-normal.woff2) format('woff2')}
+:root{
+  --bg:#0b1426;--bg2:#111d36;--text:#f1efe8;--muted:#b4bccd;--accent:#d9bd7c;--blue:#6f9fe0;--cyan:#7fd0c8;--rose:#e39a8f;
+  --accent-rgb:217,189,124;--cyan-rgb:127,208,200;--blue-rgb:111,159,224;--rose-rgb:227,154,143;
+  --glass:rgba(255,255,255,.04);--line:rgba(217,189,124,.2);--nav:rgba(11,20,38,.92);--label:rgba(11,20,38,.88);
+  --ink:#1a1407;--cvink:#1a1407;--w1:#d9bd7c;--w2:#6f9fe0;--w3:#7fd0c8;--w4:#ffffff;
+  --g1:#d9bd7c;--g2:#d9bd7c;--g3:#d9bd7c;
+  --serif:'Source Serif',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+}
+:root[data-theme=light]{
+  --bg:#fbfaf7;--bg2:#ffffff;--text:#13203b;--muted:#48546b;--accent:#1b4a86;--blue:#2f6db5;--cyan:#0d6464;--rose:#862c3a;
+  --accent-rgb:27,74,134;--cyan-rgb:13,100,100;--blue-rgb:47,109,181;--rose-rgb:134,44,58;
+  --glass:#ffffff;--line:rgba(27,74,134,.2);--nav:rgba(255,255,255,.92);--label:rgba(255,255,255,.94);
+  --ink:#ffffff;--cvink:#ffffff;--w1:#1b4a86;--w2:#2f6db5;--w3:#0d6464;--w4:#13203b;
+  --g1:#1b4a86;--g2:#1b4a86;--g3:#1b4a86;
+}
