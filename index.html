@@ -13,6 +13,8 @@
 <link rel="stylesheet" href="css/day.css">
 <link rel="stylesheet" href="css/avatar.css">
 <link rel="stylesheet" href="css/scholar.css">
+<link rel="stylesheet" href="css/ideas.css">
+<link rel="stylesheet" href="css/contact.css">
 <script src="js/theme.js"></script>
 </head>
 <body>
@@ -26,7 +28,7 @@
   <div id="navlinks">
     <a href="#about">About</a><a href="#thesis">Thesis</a><a href="#publications">Publications</a><a href="#projects">Projects</a>
     <a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#service">Service</a>
-    <a href="#roadmap">Roadmap</a><a href="#contact">Contact</a>
+    <a href="#research">Research Ideas</a><a href="#contact">Contact</a>
     <a class="cv mini" data-cv download><span>Download CV</span><b aria-hidden="true">↓</b></a>
   </div>
 </nav>
@@ -112,14 +114,32 @@
     </div>
   </section>
 
-  <section id="roadmap"><h2>Research roadmap</h2><p class="note">Planned directions, 2027 to 2028.</p><div id="roadlist" class="grid"></div></section>
+  <section id="research">
+    <h2>Research Ideas</h2>
+    <h3 class="ideas-title">From signals to decisions: intelligent systems <em>people can trust</em></h3>
+    <p class="ideas-lead">A model that is accurate but cannot explain itself is hard to trust beside a patient, inside a robot or on an engine. These are the questions I want to pursue next. They grow from my background in mechatronics, information systems and machine learning, and each one is scoped to start small and be tested honestly.</p>
+    <p class="ideas-quote">An intelligent system should not only answer. It should show why, say how sure it is, and protect the people behind its data.</p>
+    <div class="glass panel"><h3>The idea that connects them</h3><p>Sense the world, understand it, explain the reasoning, then act, and learn from what happens.</p><div id="loop"></div></div>
+    <div class="charts">
+      <div class="glass panel"><h3>Foundation: publications by year</h3><p>Counted from my publication list.</p><div id="byyear" class="byyear"></div></div>
+      <div class="glass panel"><h3>Foundation: research topics</h3><p>Publications per topic; one paper can have several.</p><div id="bytopic"></div></div>
+    </div>
+    <p class="note">Five proposed directions. These are plans, not results. Feasibility bars are my planning estimate: more filled means easier or stronger.</p>
+    <div id="idealist"></div>
+    <div class="glass panel"><h3>Proposed timeline</h3><p>Overlapping so that methods from one direction feed the next.</p><div id="gantt"></div></div>
+    <div class="glass panel ideas-end"><h3>Interested in one of these?</h3><p>I welcome collaborators, mentors and data partners.</p><a class="ghost" href="#contact">Start a conversation</a></div>
+  </section>
 
   <section id="contact" class="contact glass">
-    <h2>Let's collaborate</h2>
-    <p>Open to research collaboration, peer review and academic opportunities.</p>
-    <p><a class="mail" data-mail></a></p>
+    <p class="cx-eyebrow">Let’s connect</p>
+    <h2>Better questions.<em>More reliable AI.</em></h2>
+    <p class="cx-body">Open to research conversations and collaborations in trustworthy AI, robotics, knowledge engineering and the Internet of Things (IoT).</p>
+    <ul class="cx-fields" aria-label="Fields I would like to collaborate in">
+      <li>Knowledge Engineering</li><li>Internet of Things</li><li>Trustworthy AI</li><li>Machine Learning</li><li>Robotics</li><li>Healthcare</li>
+    </ul>
+    <a class="cv" href="mailto:haque.36@wright.edu?subject=Research%20conversation"><span>Start a conversation</span><b aria-hidden="true">→</b></a>
+    <p class="cx-mailrow"><a class="mail" data-mail></a></p>
     <div class="socials" data-socials></div>
-    <a class="cv" data-cv download><span>Download CV</span><b aria-hidden="true">↓</b></a>
   </section>
 </main>
 <footer>© <span id="year"></span> Md Musa Haque · <span id="updated"></span></footer>
@@ -130,11 +150,12 @@
 <script src="data/thesis.js"></script>
 <script src="data/skills.js"></script>
 <script src="data/service.js"></script>
-<script src="data/roadmap.js"></script>
+<script src="data/ideas.js"></script>
 <script src="data/auto.js"></script>
 <script src="js/icons.js"></script>
 <script src="js/main.js"></script>
 <script src="js/avatar.js"></script>
+<script src="js/ideas.js"></script>
 <script src="js/citations.js"></script>
 <script src="js/cursor.js"></script>
 <script src="js/vendor/three.min.js"></script>

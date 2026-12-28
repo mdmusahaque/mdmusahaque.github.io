@@ -18,9 +18,10 @@ Static site, no build step.
 | Live citations | `js/citations.js` |
 | Skills | `data/skills.js` |
 | Editorial boards, reviews, awards | `data/service.js` |
-| Research roadmap | `data/roadmap.js` |
+| Contact section ("Let's connect") | `index.html` (text), `css/contact.css` (look) |
+| Research Ideas | `data/ideas.js` (text), `js/ideas.js` (graphics), `css/ideas.css` (look) |
 | Colors and fonts | `css/theme.css` |
-| Day mode colors and button | `css/day.css`, `js/theme.js` |
+| Day mode colors and button (site opens in night mode) | `css/day.css`, `js/theme.js` |
 | Layout / effects | `css/layout.css`, `css/effects.css` |
 | Mouse effect | `js/cursor.js` |
 | 3D design ("Neural Cortex") | `js/wireframe.js` |

@@ -29,7 +29,6 @@
   $('#boards').innerHTML=S.editorialBoards.map(b=>`<li>${esc(b)}</li>`).join('');
   $('#reviews').innerHTML=[...S.peerReviews].sort((a,b)=>b.count-a.count).map(r=>`<li><span>${esc(r.journal)}</span><b>${r.count}</b></li>`).join('');
   $('#awards').innerHTML=S.awards.map(a=>`<p><strong>${esc(a.title)}</strong></p><p class="note">${esc(a.detail)}</p><p><em>“${esc(a.paper)}”</em></p>`).join('');
-  $('#roadlist').innerHTML=PF.roadmap.map(r=>`<article class="glass tilt"><p class="meta">${r.start} to ${r.end}</p><h3>${esc(r.title)}</h3><p class="note">${esc(r.summary)}</p>${tags(r.tags)}</article>`).join('');
 
   /* publications: search + topic filter */
   let topic='All';
