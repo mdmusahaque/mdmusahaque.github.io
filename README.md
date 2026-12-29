@@ -23,6 +23,7 @@ Static site, no build step.
 | Colors and fonts | `css/theme.css` |
 | Day mode colors and button (site opens in night mode) | `css/day.css`, `js/theme.js` |
 | Layout / effects | `css/layout.css`, `css/effects.css` |
+| Browser-tab title and link preview | `index.html` (top), `js/title.js`, `assets/social.png` |
 | Mouse effect | `js/cursor.js` |
 | 3D design ("Neural Cortex") | `js/wireframe.js` |
 | Photo / CV | `assets/` (keep the same file names) |

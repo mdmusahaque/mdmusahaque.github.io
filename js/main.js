@@ -57,7 +57,7 @@
   window.PF_showCitations=(n,note)=>{if(P.citationsManual!=null)return;count('#m-cite',n);$('#m-cite-note').textContent=note;};
 
   $('#year').textContent=new Date().getFullYear();
-  if(A.updated)$('#updated').textContent='Metrics updated '+A.updated;
+  if(A.updated)$('#updated').textContent='· Metrics updated '+A.updated;
 
   /* typing line */
   const el=$('#typed'); let i=0,j=P.fields[0].length,del=true;
@@ -73,6 +73,7 @@
   })();
 
   $('#menu').onclick=()=>{const o=$('#navlinks').classList.toggle('open');$('#menu').setAttribute('aria-expanded',o);};
+  $('#navlinks').addEventListener('click',e=>{if(e.target.closest('a')){$('#navlinks').classList.remove('open');$('#menu').setAttribute('aria-expanded',false);}});
   $('#navlinks').onclick=()=>$('#navlinks').classList.remove('open');
 
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.05});
